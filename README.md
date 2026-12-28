@@ -77,4 +77,4 @@ expenses.csv holds the expenses imported from the made-up practice file and any 
 
 ## What this project taught me
 
-WRITE TWO OR THREE SENTENCES IN YOUR OWN WORDS: WHAT WAS NEW, WHAT WAS HARD, WHAT YOU WOULD DO NEXT.
+I learned how to save and read data with CSV files and use dictionaries for totals. Cleaning messy data was new to me. Next, I want to add a budget warning.
